@@ -2,7 +2,9 @@
 
 **Eat what expires first.** Front Shelf is a food date tracker and recipe finder for students who live in dorms or cook in small kitchens.
 
-**Live site:** PASTE_YOUR_VERCEL_URL_HERE
+**Live site:** https://dlassignment4kim-gyubin.vercel.app
+
+**Author:** Gyubin Kim (김규빈), student ID 20260058
 
 ## Overview
 
@@ -12,7 +14,7 @@ Food in a shared or small fridge is easy to forget until its date has passed. Fr
 
 - **Shelves by urgency:** food is placed on the Front (today to 2 days), Middle (3 to 7 days) or Back (8 days or more) shelf. Food past its date is shown separately.
 - **Add, edit and finish items:** with input checks, storage filters and an Undo button.
-- **Recipe matching:** 14 recipes ranked by the closest date they use, then by fewest missing ingredients. Food past its date is never used.
+- **Recipe matching:** 17 recipes, including ramen, tteokbokki and malatang, ranked by the closest date they use, then by fewest missing ingredients. Food past its date is never used.
 - **Equipment filter:** no cooking, microwave or stove.
 - **"I made this":** tick the ingredients you used up and they leave the shelf.
 - **Monthly progress:** how much food was eaten and how much was thrown away.

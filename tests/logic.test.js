@@ -44,6 +44,14 @@ test("names are matched as whole ingredients", () => {
   for (const target of Object.values(app.ALIASES)) assert.ok(app.KNOWN_INGREDIENTS.has(target), target);
 });
 
+test("favorite dishes are found from English and Korean names", () => {
+  const first = (name) => app.rankRecipes(app.RECIPES, [item(name, TODAY)], TODAY).map((result) => result.recipe.id);
+  assert.ok(first("떡볶이 떡").includes("tteokbokki"));
+  assert.ok(first("Rice cakes").includes("tteokbokki"));
+  assert.ok(first("청경채").includes("malatang"));
+  assert.ok(first("라면").includes("kimchi-cheese-ramen"));
+});
+
 test("food past its date never reaches a recipe", () => {
   assert.equal(app.rankRecipes(app.RECIPES, [item("Tofu", "2026-12-16")], TODAY).length, 0);
 });

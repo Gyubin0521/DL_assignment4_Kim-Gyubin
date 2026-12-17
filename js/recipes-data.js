@@ -28,7 +28,13 @@ const RECIPES = [
   { id: "tomato-egg", name: "Tomato and egg stir-fry", tool: "stove", minutes: 10, ingredients: ["tomato", "egg", "green onion"], pantry: ["oil", "salt"],
     steps: ["Scramble the egg in oil until set, then take it out.", "Cook the chopped tomato until it turns saucy.", "Put the egg back, add salt and green onion, and stir."] },
   { id: "tofu-soup", name: "Tofu and mushroom soup", tool: "stove", minutes: 12, ingredients: ["tofu", "mushroom", "onion"], pantry: ["soy sauce"],
-    steps: ["Simmer sliced onion and mushroom in two cups of water for 6 minutes.", "Add cubed tofu and a spoon of soy sauce.", "Simmer for 3 more minutes."] }
+    steps: ["Simmer sliced onion and mushroom in two cups of water for 6 minutes.", "Add cubed tofu and a spoon of soy sauce.", "Simmer for 3 more minutes."] },
+  { id: "kimchi-cheese-ramen", name: "Kimchi cheese ramen", tool: "stove", minutes: 7, ingredients: ["ramen", "kimchi", "cheese"], pantry: [],
+    steps: ["Boil the water from the packet instructions with the chopped kimchi.", "Add the noodles and a little less soup powder than usual, because kimchi is salty.", "Turn off the heat and melt the cheese on top."] },
+  { id: "tteokbokki", name: "Tteokbokki", tool: "stove", minutes: 15, ingredients: ["rice cake", "fish cake", "green onion"], pantry: ["gochujang", "sugar", "soy sauce"],
+    steps: ["Stir a large spoon of gochujang, a spoon of sugar and a spoon of soy sauce into two cups of water and bring to a boil.", "Add the rice cakes and sliced fish cake.", "Simmer for 8 to 10 minutes, stirring often, until the rice cakes are soft and the sauce is thick. Add the green onion."] },
+  { id: "malatang", name: "Dorm malatang", tool: "stove", minutes: 15, ingredients: ["malatang sauce", "glass noodles", "bok choy", "mushroom", "tofu"], pantry: [],
+    steps: ["Soak the glass noodles as the package says.", "Boil three cups of water with the malatang sauce.", "Add the mushroom, tofu and noodles and simmer for 5 minutes.", "Add the bok choy and cook for 2 more minutes."] }
 ];
 
 const TOOL_NAMES = { none: "No cooking", microwave: "Microwave", stove: "Stove" };

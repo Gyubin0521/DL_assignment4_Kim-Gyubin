@@ -11,7 +11,10 @@ const ALIASES = {
   "scallion": "green onion", "spring onion": "green onion", "버섯": "mushroom", "감자": "potato",
   "토마토": "tomato", "cherry tomato": "tomato", "요거트": "yogurt", "요구르트": "yogurt", "yoghurt": "yogurt",
   "바나나": "banana", "참치": "tuna", "canned tuna": "tuna", "tuna can": "tuna", "상추": "lettuce",
-  "오이": "cucumber", "시금치": "spinach", "라면": "ramen", "오트밀": "oats", "oatmeal": "oats"
+  "오이": "cucumber", "시금치": "spinach", "라면": "ramen", "오트밀": "oats", "oatmeal": "oats",
+  "떡": "rice cake", "떡볶이떡": "rice cake", "떡볶이 떡": "rice cake", "tteok": "rice cake", "어묵": "fish cake", "오뎅": "fish cake",
+  "마라소스": "malatang sauce", "마라탕 소스": "malatang sauce", "mala sauce": "malatang sauce",
+  "당면": "glass noodles", "glass noodle": "glass noodles", "청경채": "bok choy"
 };
 
 // "2026-12-17" -> a whole day number. Date.UTC avoids time-zone and clock-change errors.

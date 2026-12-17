@@ -47,7 +47,7 @@ function finishItems(ids, result) {
 function sampleItems(today) {
   const samples = [
     ["Spinach", "fridge", 1], ["Tofu", "fridge", 2], ["Milk", "fridge", 4], ["Kimchi", "fridge", 21],
-    ["Eggs", "fridge", 9], ["Bread", "cupboard", 3], ["Cheese", "fridge", 12], ["Ham", "fridge", -1]
+    ["Eggs", "fridge", 9], ["Bread", "cupboard", 3], ["Rice cakes", "fridge", 5], ["Cheese", "fridge", 12], ["Ham", "fridge", -1]
   ];
   return samples.map(([name, place, days]) => ({ id: newId(), name, place, date: addDays(today, days) }));
 }
