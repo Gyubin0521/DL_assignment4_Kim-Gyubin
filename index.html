@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Front Shelf: eat what expires first</title>
+  <meta name="description" content="A food date tracker and recipe finder for students who live in dorms.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Front Shelf</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="shelf.html">My shelf</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="about.html">How it works</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Eat what expires first.</h1>
+        <p class="lead">Front Shelf puts the food with the closest date at the front, then finds a simple recipe that uses it. Made for dorm fridges and small kitchens.</p>
+        <p class="actions"><a class="primary" href="shelf.html">Open my shelf</a> <a class="secondary" href="recipes.html">Find a recipe</a></p>
+      </div>
+      <div class="hero-shelf" aria-labelledby="home-note">
+        <ul class="shelf-items" id="home-shelf"></ul>
+        <p class="note" id="home-note"></p>
+      </div>
+    </section>
+
+    <section class="steps-section">
+      <h2>Three steps, about a minute</h2>
+      <ol class="steps">
+        <li><h3>Add the food you bought</h3><p>Type the name and the date on the package.</p></li>
+        <li><h3>Look at the front shelf</h3><p>Food with 2 days or less is always there, so you know what to eat tonight.</p></li>
+        <li><h3>Pick a recipe</h3><p>Filter by what you can use: no cooking, a microwave or a stove.</p></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Front Shelf is a student project for Data Literacy Foundations, 2026 Fall. Your food list stays in this browser.</p>
+  </footer>
+
+  <script src="js/recipes-data.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

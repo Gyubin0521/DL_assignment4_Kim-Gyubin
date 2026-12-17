@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works | Front Shelf</title>
+  <meta name="description" content="How Front Shelf sorts food, ranks recipes and stores data.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Front Shelf</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shelf.html">My shelf</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="about.html" aria-current="page">How it works</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="about">
+      <h1>How it works</h1>
+      <p class="lead">Shops put older stock at the front so it sells first. Front Shelf does the same with your food.</p>
+
+      <h2>How food is sorted</h2>
+      <table>
+        <thead><tr><th scope="col">Shelf</th><th scope="col">Time left</th><th scope="col">What to do</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Past the date</th><td>Date has passed</td><td>Check it. Do not eat it if you are unsure.</td></tr>
+          <tr><th scope="row">Front</th><td>Today to 2 days</td><td>Eat it now</td></tr>
+          <tr><th scope="row">Middle</th><td>3 to 7 days</td><td>Plan it for this week</td></tr>
+          <tr><th scope="row">Back</th><td>8 days or more</td><td>Leave it for later</td></tr>
+        </tbody>
+      </table>
+
+      <h2>How recipes are ranked</h2>
+      <p>A recipe shows up when it uses at least one item on your shelf. The recipe that uses the closest date comes first. If two use the same date, the one with fewer missing ingredients wins, then the faster one. Food past its date is never counted.</p>
+
+      <h2>Questions</h2>
+      <details><summary>Can Front Shelf tell me if food is safe?</summary><p>No. It only compares dates. Follow the storage instructions on the package, and throw food away if it looks or smells wrong.</p></details>
+      <details><summary>Where is my list saved?</summary><p>In this browser on this device. There is no account and nothing is sent to a server. Clearing your browser data also clears your shelf.</p></details>
+      <details><summary>Why does my food not match a recipe?</summary><p>Recipes know a short list of basic ingredients. Pick a suggested name when you add food. Common Korean names such as 계란 and 두부 also work.</p></details>
+      <details><summary>What about food I have frozen?</summary><p>Freezing changes how long food keeps. Edit the item, choose Freezer and enter the date you want to use it by.</p></details>
+
+      <p class="actions"><a class="primary" href="shelf.html">Open my shelf</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Front Shelf is a student project for Data Literacy Foundations, 2026 Fall. Your food list stays in this browser.</p>
+  </footer>
+
+</body>
+</html>

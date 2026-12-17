@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My shelf | Front Shelf</title>
+  <meta name="description" content="Add food, see what to eat first and track what you finish.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Front Shelf</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shelf.html" aria-current="page">My shelf</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="about.html">How it works</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>My shelf</h1>
+    <div class="shelf-layout">
+      <div class="side">
+        <form id="item-form" novalidate>
+          <h2 id="form-title">Add food</h2>
+          <label for="name">Food</label>
+          <input id="name" type="text" list="food-names" maxlength="30" autocomplete="off" aria-describedby="name-help form-error">
+          <datalist id="food-names"></datalist>
+          <p class="help" id="name-help">Suggested names work with recipes.</p>
+          <label for="date">Date on the package</label>
+          <input id="date" type="date" aria-describedby="form-error">
+          <label for="place">Where you keep it</label>
+          <select id="place">
+            <option value="fridge">Fridge</option>
+            <option value="freezer">Freezer</option>
+            <option value="cupboard">Cupboard</option>
+          </select>
+          <p class="error" id="form-error" role="alert"></p>
+          <div class="actions">
+            <button class="primary" id="save-button" type="submit">Add to shelf</button>
+            <button class="secondary" id="cancel-button" type="button" hidden>Cancel</button>
+          </div>
+        </form>
+
+        <section class="progress">
+          <h2>This month</h2>
+          <progress id="progress-bar" max="100" value="0" aria-labelledby="progress-text"></progress>
+          <p id="progress-text"></p>
+        </section>
+      </div>
+
+      <div class="fridge">
+        <div class="filters" id="filters" role="group" aria-label="Show food from">
+          <button type="button" data-place="all" aria-pressed="true">All</button>
+          <button type="button" data-place="fridge" aria-pressed="false">Fridge</button>
+          <button type="button" data-place="freezer" aria-pressed="false">Freezer</button>
+          <button type="button" data-place="cupboard" aria-pressed="false">Cupboard</button>
+        </div>
+        <div class="empty" id="empty">
+          <h2>Your shelf is empty</h2>
+          <p>Add the first thing you see in your fridge, or try the page with sample food.</p>
+          <button class="secondary" id="sample-button" type="button">Add sample food</button>
+        </div>
+        <div id="shelves"></div>
+      </div>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Front Shelf is a student project for Data Literacy Foundations, 2026 Fall. Your food list stays in this browser.</p>
+  </footer>
+
+  <script src="js/recipes-data.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/shelf.js"></script>
+</body>
+</html>

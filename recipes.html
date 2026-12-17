@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipes | Front Shelf</title>
+  <meta name="description" content="Recipes ranked by the food on your shelf that expires first.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Front Shelf</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shelf.html">My shelf</a></li>
+        <li><a href="recipes.html" aria-current="page">Recipes</a></li>
+        <li><a href="about.html">How it works</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Recipes for your shelf</h1>
+    <div class="filters" role="group" aria-label="What can you cook with?">
+      <button type="button" data-tool="all" aria-pressed="true">Any equipment</button>
+      <button type="button" data-tool="none" aria-pressed="false">No cooking</button>
+      <button type="button" data-tool="microwave" aria-pressed="false">Microwave</button>
+      <button type="button" data-tool="stove" aria-pressed="false">Stove</button>
+    </div>
+    <p id="recipe-message" class="recipe-message" aria-live="polite"></p>
+    <div id="results" class="results"></div>
+
+    <dialog id="cooked-dialog" aria-labelledby="cooked-title">
+      <form id="cooked-form" method="dialog">
+        <h2 id="cooked-title"></h2>
+        <p>Tick only the items you used up. The rest stay on your shelf.</p>
+        <div id="cooked-items"></div>
+        <div class="actions">
+          <button class="primary" type="submit">Save</button>
+          <button class="secondary" id="cooked-cancel" type="button">Cancel</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Front Shelf is a student project for Data Literacy Foundations, 2026 Fall. Your food list stays in this browser.</p>
+  </footer>
+
+  <script src="js/recipes-data.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/recipes.js"></script>
+</body>
+</html>
